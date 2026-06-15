@@ -1,0 +1,111 @@
+/* Gallery layout overrides for the home page gallery section containing
+   the exact heading "Privește atmosfera La Monu". All rules are scoped to
+   section.gallery-section#gallery to avoid affecting other gallery pages. */
+
+section.gallery-section#gallery {
+  background: #f8f4ee !important;
+  padding: 60px 40px !important;
+  min-height: auto !important;
+  height: auto !important;
+}
+
+/* Central container */
+section.gallery-section#gallery .gallery-container {
+  max-width: 1280px !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+}
+
+/* Main layout: left fixed column (text), right flexible (images) */
+section.gallery-section#gallery .gallery-content {
+  display: grid !important;
+  grid-template-columns: 300px 1fr !important;
+  gap: 48px !important;
+  align-items: center !important;
+}
+
+/* Left text column fixed width */
+section.gallery-section#gallery .gallery-text {
+  max-width: 320px !important;
+  color: #5a3b25 !important; /* requested general left text color */
+}
+
+section.gallery-section#gallery .gallery-subtitle,
+section.gallery-section#gallery .section-label {
+  color: #9b7654 !important;
+}
+
+section.gallery-section#gallery .gallery-title {
+  color: #4b2f1f !important;
+}
+
+section.gallery-section#gallery .gallery-description {
+  color: #6f5847 !important;
+}
+
+section.gallery-section#gallery .gallery-button {
+  color: #6b4a32 !important;
+  border-color: #9b7654 !important;
+  background: transparent !important;
+}
+
+/* Right column: images container should not overflow */
+section.gallery-section#gallery .gallery-images {
+  overflow: hidden !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Images grid: 4 equal columns */
+section.gallery-section#gallery .gallery-images-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 12px !important;
+  align-items: start !important;
+}
+
+/* Each image item */
+section.gallery-section#gallery .gallery-img {
+  width: 100% !important;
+  height: 270px !important;
+  overflow: hidden !important;
+  border-radius: 5px !important;
+  display: block !important;
+}
+
+section.gallery-section#gallery .gallery-img img {
+  width: 100% !important;
+  height: 270px !important;
+  object-fit: cover !important;
+  display: block !important;
+}
+
+/* Ensure all 4 images show on one row for desktop; hide extras beyond 4 */
+@media (min-width: 900px) {
+  section.gallery-section#gallery .gallery-images-grid .gallery-img:nth-child(n+5) {
+    display: none !important;
+  }
+}
+
+/* Responsive adjustments: if screen is narrow, stack content and reduce image height */
+@media (max-width: 992px) {
+  section.gallery-section#gallery {
+    padding: 40px 20px !important;
+  }
+  section.gallery-section#gallery .gallery-content {
+    grid-template-columns: 1fr !important;
+    gap: 24px !important;
+  }
+  section.gallery-section#gallery .gallery-text {
+    max-width: 100% !important;
+  }
+  section.gallery-section#gallery .gallery-images-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+  }
+  section.gallery-section#gallery .gallery-img,
+  section.gallery-section#gallery .gallery-img img {
+    height: 180px !important;
+  }
+}
+

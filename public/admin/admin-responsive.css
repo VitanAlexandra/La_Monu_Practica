@@ -1,0 +1,1463 @@
+/* =============================================
+   ADMIN PANEL RESPONSIVE STYLESHEET
+   ============================================= */
+
+/* =============================================
+   ADMIN RESPONSIVE - TABLET & MOBILE (MAX 992px)
+   ============================================= */
+
+@media (max-width: 992px) {
+    html,
+    body {
+        overflow-x: hidden !important;
+    }
+
+    .admin-layout,
+    .admin-wrapper,
+    .dashboard-layout,
+    .admin-container {
+        width: 100% !important;
+        max-width: 100% !important;
+        overflow-x: hidden !important;
+    }
+
+    .admin-main,
+    .admin-content,
+    .dashboard-main,
+    .dashboard-content,
+    main {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        padding: 16px !important;
+        overflow-x: hidden !important;
+    }
+
+    .admin-sidebar,
+    .sidebar {
+        position: fixed !important;
+        top: 0 !important;
+        left: -280px !important;
+        width: 260px !important;
+        height: 100vh !important;
+        z-index: 9999 !important;
+        transition: left 0.3s ease !important;
+        overflow-y: auto !important;
+        box-shadow: 8px 0 30px rgba(0, 0, 0, 0.22) !important;
+    }
+
+    .admin-sidebar.open,
+    .sidebar.open,
+    body.sidebar-open .admin-sidebar,
+    body.sidebar-open .sidebar {
+        left: 0 !important;
+    }
+
+    .admin-sidebar .logo,
+    .admin-sidebar .admin-logo,
+    .sidebar .logo {
+        font-size: 22px !important;
+        line-height: 1.1 !important;
+        white-space: normal !important;
+    }
+
+    .admin-sidebar a,
+    .sidebar a,
+    .admin-sidebar .menu-item,
+    .sidebar .menu-item,
+    .admin-menu a,
+    .sidebar-menu a {
+        display: flex !important;
+        align-items: center !important;
+        gap: 12px !important;
+        width: 100% !important;
+        padding: 13px 18px !important;
+        font-size: 15px !important;
+        white-space: nowrap !important;
+    }
+
+    .admin-sidebar svg,
+    .sidebar svg,
+    .admin-sidebar i,
+    .sidebar i,
+    .admin-menu i,
+    .sidebar-menu i {
+        flex: 0 0 auto !important;
+        width: 20px !important;
+        min-width: 20px !important;
+    }
+
+    .admin-sidebar span,
+    .sidebar span,
+    .admin-menu .menu-label,
+    .sidebar-menu .menu-label,
+    .menu-label {
+        display: inline !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        white-space: nowrap !important;
+    }
+
+    .admin-menu-toggle,
+    .mobile-menu-toggle {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: 44px !important;
+        height: 44px !important;
+        border-radius: 10px !important;
+        z-index: 10000 !important;
+        background: transparent !important;
+        border: none !important;
+        color: var(--text-primary);
+        cursor: pointer !important;
+        font-size: 20px !important;
+    }
+
+    .admin-overlay,
+    .sidebar-overlay {
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.35);
+        z-index: 9998;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .admin-overlay.visible,
+    .sidebar-overlay.visible,
+    body.sidebar-open .admin-overlay,
+    body.sidebar-open .sidebar-overlay,
+    .admin-sidebar.open ~ .admin-overlay,
+    .admin-sidebar.open ~ .sidebar-overlay {
+        display: block;
+        opacity: 1;
+    }
+}
+
+/* =============================================
+   ADMIN RESPONSIVE - MOBILE & TABLET (MAX 768px)
+   ============================================= */
+
+@media (max-width: 768px) {
+    .admin-main,
+    .admin-content,
+    .dashboard-main,
+    .dashboard-content,
+    main {
+        padding: 10px !important;
+    }
+
+    .admin-card,
+    .dashboard-card,
+    .stat-card,
+    .card,
+    .panel,
+    .admin-panel {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        padding: 14px !important;
+        border-radius: 14px !important;
+        overflow: hidden !important;
+        margin-bottom: 12px !important;
+    }
+
+    .admin-grid,
+    .dashboard-grid,
+    .stats-grid,
+    .cards-grid,
+    .form-grid,
+    .settings-grid,
+    .site-images-grid,
+    .gallery-admin-grid,
+    .testimonial-card-grid {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        gap: 12px !important;
+        width: 100% !important;
+        margin: 0 !important;
+    }
+
+    .admin-page-header,
+    .card-header,
+    .dashboard-header,
+    .gallery-admin-top,
+    .testimonial-card-header {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 10px !important;
+        margin: 0 0 14px 0 !important;
+    }
+
+    .admin-page-header h1,
+    .card-header h1,
+    .card-header h2,
+    .dashboard-header h1,
+    .card-header h3 {
+        font-size: 22px !important;
+        line-height: 1.2 !important;
+        word-break: break-word !important;
+        margin: 0 !important;
+    }
+
+    .admin-card p,
+    .dashboard-card p,
+    .card p {
+        font-size: 14px !important;
+        line-height: 1.45 !important;
+        margin: 0 0 8px 0 !important;
+    }
+
+    input,
+    select,
+    textarea {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        min-height: 42px !important;
+        padding: 10px 12px !important;
+        font-size: 15px !important;
+        border-radius: 12px !important;
+    }
+
+    .btn,
+    button,
+    .admin-btn,
+    .btn-admin,
+    .btn-primary,
+    .btn-secondary {
+        max-width: 100% !important;
+        min-height: 40px !important;
+        padding: 10px 14px !important;
+        font-size: 14px !important;
+        border-radius: 12px !important;
+        white-space: normal !important;
+        width: auto !important;
+    }
+
+    .btn-logout {
+        max-width: none !important;
+        min-height: 32px !important;
+        padding: 0 !important;
+        width: 32px !important;
+        height: 32px !important;
+        border-radius: 50% !important;
+        font-size: 14px !important;
+    }
+
+    .btn-logout i {
+        font-size: 14px !important;
+    }
+
+    .admin-actions,
+    .table-actions,
+    .form-actions,
+    .gallery-form-actions,
+    .testimonial-card-actions {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        gap: 8px !important;
+        width: 100% !important;
+        margin-top: 10px !important;
+    }
+
+    .admin-actions .btn,
+    .table-actions .btn,
+    .form-actions .btn,
+    .admin-actions button,
+    .table-actions button,
+    .form-actions button,
+    .gallery-form-actions .btn,
+    .gallery-form-actions button,
+    .testimonial-card-actions .btn,
+    .testimonial-card-actions button {
+        flex: 1 1 auto !important;
+        justify-content: center !important;
+        min-width: 70px !important;
+    }
+
+    img {
+        max-width: 100% !important;
+        height: auto !important;
+    }
+
+    /* Admin header responsive */
+    .admin-header {
+        padding: 10px 10px !important;
+        flex-direction: row !important;
+        gap: 10px !important;
+        align-items: center !important;
+    }
+
+    .header-left {
+        display: flex !important;
+        align-items: center !important;
+        gap: 10px !important;
+        flex: 1 1 auto !important;
+    }
+
+    .header-left h1 {
+        font-size: 20px !important;
+        margin: 0 !important;
+        flex: 1 1 auto !important;
+    }
+
+    .header-right {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: flex-end !important;
+        gap: 8px !important;
+    }
+
+    .admin-user {
+        display: flex !important;
+        align-items: center !important;
+        gap: 8px !important;
+        flex-wrap: nowrap !important;
+    }
+
+    .admin-user > div:not(.avatar) {
+        display: none !important;
+    }
+
+    .avatar {
+        width: 32px !important;
+        height: 32px !important;
+        min-width: 32px !important;
+        font-size: 14px !important;
+    }
+
+    .user-name,
+    .user-email {
+        font-size: 12px !important;
+        margin: 0 !important;
+    }
+
+    /* Form specific */
+    .form-row,
+    .service-form-row,
+    .gallery-form-row,
+    .admin-form-grid,
+    .testimonial-form-grid {
+        grid-template-columns: 1fr !important;
+        gap: 12px !important;
+        margin-bottom: 0 !important;
+    }
+
+    .form-group {
+        width: 100% !important;
+        margin: 0 0 10px 0 !important;
+    }
+
+    label {
+        display: block !important;
+        margin-bottom: 6px !important;
+        font-size: 13px !important;
+        font-weight: 600 !important;
+    }
+
+    /* Table styling compact */
+    .table-responsive,
+    .admin-table-wrapper,
+    .table-wrapper {
+        margin-top: 10px !important;
+        border-radius: 12px !important;
+        overflow: hidden !important;
+    }
+
+    th,
+    td {
+        padding: 10px !important;
+        font-size: 13px !important;
+    }
+
+    th {
+        font-weight: 600 !important;
+    }
+}
+
+/* =============================================
+   INLINE STYLE FIXES (MAX 768px)
+   ============================================= */
+
+@media (max-width: 768px) {
+    /* Fix inline padding styles that are too large */
+    div[style*="padding: 20px"],
+    div[style*="padding: 28px"],
+    div[style*="padding: 32px"],
+    section[style*="padding: 20px"],
+    section[style*="padding: 28px"],
+    section[style*="padding: 32px"] {
+        padding: 10px !important;
+    }
+
+    /* Fix form container padding */
+    [style*="padding: 20px 0"],
+    .form-wrapper[style*="padding"],
+    .form-container[style*="padding"] {
+        padding: 10px 0 !important;
+    }
+
+    /* Fix large gaps between elements */
+    [style*="gap: 30px"],
+    [style*="gap: 20px"] {
+        gap: 12px !important;
+    }
+
+    /* Fix margin-bottom on large elements */
+    [style*="margin-bottom: 30px"],
+    [style*="margin-bottom: 24px"] {
+        margin-bottom: 12px !important;
+    }
+
+    /* Ensure select dropdowns are full-width even with inline styles */
+    select[style*="width"],
+    select[style*="max-width"] {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    /* Fix flex containers with large gaps */
+    div[style*="display: flex"][style*="gap: 20px"],
+    div[style*="display: flex"][style*="gap: 30px"] {
+        gap: 8px !important;
+    }
+
+    /* Fix modal and dialog layouts */
+    .modal-body,
+    .modal-content,
+    .dialog {
+        padding: 14px !important;
+    }
+
+    /* Ensure action buttons group properly */
+    .button-group,
+    .action-group {
+        gap: 8px !important;
+    }
+
+    /* Fix border radius on form elements */
+    input[style*="border-radius"],
+    select[style*="border-radius"],
+    textarea[style*="border-radius"] {
+        border-radius: 12px !important;
+    }
+
+    /* Ensure form labels align properly */
+    .form-label,
+    form label {
+        display: block !important;
+        margin-bottom: 6px !important;
+        font-size: 13px !important;
+    }
+
+    /* Fix button spacing in modals */
+    .modal-footer,
+    .dialog-actions {
+        gap: 8px !important;
+        padding: 10px !important;
+    }
+
+    /* Sidebar bottom section cleanup */
+    .sidebar-bottom {
+        gap: 8px !important;
+        padding: 12px !important;
+    }
+
+    /* Alert/message padding */
+    .alert,
+    .alert-success,
+    .alert-error,
+    .alert-warning,
+    .alert-info {
+        padding: 12px 10px !important;
+        margin-bottom: 10px !important;
+        border-radius: 12px !important;
+    }
+
+    .alert ul {
+        margin: 6px 0 0 14px !important;
+        padding: 0 !important;
+        font-size: 12px !important;
+    }
+
+    /* Fix heading margins */
+    h1, h2, h3, h4, h5 {
+        margin-bottom: 8px !important;
+    }
+
+    /* Fix paragraph margins in cards */
+    .card p,
+    .admin-card p {
+        margin-bottom: 8px !important;
+    }
+
+    /* Ensure tables don't overflow */
+    table {
+        max-width: 100% !important;
+    }
+
+    /* Fix tr/td heights to be more compact */
+    tr {
+        height: auto !important;
+    }
+}
+
+/* =============================================
+   TABLE RESPONSIVE (MAX 768px)
+   ============================================= */
+
+@media (max-width: 768px) {
+    .table-responsive,
+    .admin-table-wrapper,
+    .table-wrapper,
+    .data-table {
+        width: 100% !important;
+        max-width: 100% !important;
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch !important;
+        display: block !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    table {
+        min-width: 680px !important;
+        width: 100% !important;
+        margin: 0 !important;
+    }
+
+    th,
+    td {
+        white-space: nowrap !important;
+        padding: 12px !important;
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
+    }
+
+    thead {
+        position: sticky !important;
+        top: 0 !important;
+    }
+}
+
+/* =============================================
+   VERY SMALL PHONES (MAX 480px)
+   ============================================= */
+
+@media (max-width: 480px) {
+    .admin-main,
+    .admin-content,
+    .dashboard-main,
+    .dashboard-content,
+    main {
+        padding: 8px !important;
+    }
+
+    .admin-card,
+    .dashboard-card,
+    .stat-card,
+    .card,
+    .panel {
+        padding: 12px !important;
+        margin-bottom: 10px !important;
+        border-radius: 12px !important;
+    }
+
+    .admin-page-header h1,
+    .card-header h1,
+    .card-header h2,
+    .dashboard-header h1,
+    h1 {
+        font-size: 20px !important;
+        margin: 0 !important;
+    }
+
+    .admin-page-header h2 {
+        font-size: 18px !important;
+    }
+
+    .admin-card p,
+    .card p {
+        font-size: 13px !important;
+        margin: 0 0 6px 0 !important;
+    }
+
+    .btn,
+    button,
+    .admin-btn {
+        width: auto !important;
+        min-height: 38px !important;
+        padding: 9px 12px !important;
+        font-size: 13px !important;
+        border-radius: 10px !important;
+    }
+
+    .admin-actions .btn,
+    .table-actions .btn,
+    .form-actions .btn,
+    .admin-actions button,
+    .table-actions button,
+    .form-actions button {
+        width: 100% !important;
+    }
+
+    input,
+    select,
+    textarea {
+        min-height: 40px !important;
+        padding: 9px 10px !important;
+        font-size: 15px !important;
+        border-radius: 10px !important;
+    }
+
+    .admin-header {
+        padding: 8px 8px !important;
+        flex-direction: row !important;
+        gap: 8px !important;
+        align-items: center !important;
+    }
+
+    .header-left h1 {
+        font-size: 18px !important;
+    }
+
+    .avatar {
+        width: 30px !important;
+        height: 30px !important;
+        min-width: 30px !important;
+        font-size: 12px !important;
+    }
+
+    .admin-menu-toggle {
+        width: 36px !important;
+        height: 36px !important;
+        font-size: 16px !important;
+    }
+
+    .admin-sidebar a,
+    .admin-menu a,
+    .sidebar-menu a {
+        padding: 11px 14px !important;
+        font-size: 13px !important;
+    }
+
+    .admin-sidebar i,
+    .admin-menu i,
+    .sidebar-menu i {
+        width: 16px !important;
+        font-size: 13px !important;
+    }
+
+    table {
+        min-width: 620px !important;
+        font-size: 12px !important;
+    }
+
+    th,
+    td {
+        padding: 8px !important;
+        font-size: 12px !important;
+    }
+
+    .form-group {
+        margin-bottom: 8px !important;
+    }
+
+    label {
+        font-size: 12px !important;
+        margin-bottom: 4px !important;
+    }
+}
+
+/* =============================================
+   ADDITIONAL RESPONSIVE OVERRIDES
+   ============================================= */
+
+/* Fix inline padding/margin on containers */
+@media (max-width: 768px) {
+    [style*="padding: 20px"],
+    [style*="padding: 28px"],
+    [style*="padding: 32px"] {
+        padding: 12px !important;
+    }
+
+    [style*="padding: 20px 0"] {
+        padding: 12px 0 !important;
+    }
+
+    [style*="gap: 30px"],
+    [style*="gap: 20px"] {
+        gap: 12px !important;
+    }
+
+    /* Ensure overflow-x auto is applied to all table wrappers */
+    div[style*="overflow-x: auto"],
+    .table-wrapper,
+    .data-table {
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch !important;
+        width: 100% !important;
+    }
+
+    /* Ensure selects are full-width */
+    select[style*="padding: 8px"] {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    /* Fix modal and card layouts */
+    .modal-content,
+    .modal-body,
+    .modal-dialog {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 16px !important;
+    }
+
+    /* Ensure flex containers adapt */
+    [style*="display: flex"],
+    .flex-container {
+        flex-wrap: wrap !important;
+        gap: 8px !important;
+    }
+
+    /* Fix button groups */
+    .btn-group,
+    .button-group,
+    .action-buttons {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        gap: 8px !important;
+    }
+
+    .btn-group .btn,
+    .button-group .btn,
+    .action-buttons .btn {
+        flex: 1 1 100% !important;
+        min-width: 0 !important;
+    }
+}
+
+/* =============================================
+   SIDEBAR BOTTOM SECTION
+   ============================================= */
+
+@media (max-width: 992px) {
+    .sidebar-bottom {
+        width: 100% !important;
+        padding: 16px !important;
+        border-top: 1px solid rgba(245, 230, 211, 0.15) !important;
+        margin-top: auto !important;
+    }
+
+    .sidebar-bottom a,
+    .sidebar-bottom button,
+    .sidebar-bottom form {
+        width: 100% !important;
+        display: flex !important;
+        align-items: center !important;
+        gap: 12px !important;
+    }
+
+    .sidebar-bottom button,
+    .sidebar-bottom form button {
+        padding: 13px 18px !important;
+        font-size: 15px !important;
+    }
+}
+
+/* =============================================
+   ALERT BOXES & MESSAGES
+   ============================================= */
+
+@media (max-width: 768px) {
+    .alert,
+    .alert-success,
+    .alert-error,
+    .alert-warning,
+    .alert-info {
+        width: 100% !important;
+        margin: 0 0 12px 0 !important;
+        padding: 14px 12px !important;
+        font-size: 13px !important;
+    }
+
+    .alert ul {
+        margin: 8px 0 0 16px !important;
+        padding: 0 !important;
+        font-size: 12px !important;
+    }
+
+    .alert li {
+        margin-bottom: 4px !important;
+    }
+}
+
+/* =============================================
+     AVAILABILITY / CALENDAR - MOBILE FIXES
+     (MAX 768px) - ensure calendar is usable on phones
+     ============================================= */
+
+@media (max-width: 768px) {
+    .availability-page,
+    .calendar-page,
+    .admin-content,
+    .admin-main {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 10px !important;
+        overflow-x: hidden !important;
+    }
+
+    .calendar-card,
+    .availability-card,
+    .card {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 14px !important;
+        border-radius: 14px !important;
+        overflow: hidden !important;
+    }
+
+    .calendar-toolbar {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 10px !important;
+    }
+
+    .calendar-picker-row {
+        display: grid !important;
+        grid-template-columns: 42px 1fr 42px !important;
+        gap: 8px !important;
+        align-items: center !important;
+    }
+
+    .calendar-nav-btn {
+        width: 42px !important;
+        height: 42px !important;
+        min-width: 42px !important;
+        padding: 0 !important;
+        border-radius: 10px !important;
+        font-size: 16px !important;
+    }
+
+    .calendar-month-picker {
+        width: 100% !important;
+        min-width: 0 !important;
+        height: 42px !important;
+        font-size: 14px !important;
+    }
+
+    .calendar-stats,
+    .availability-stats {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 8px !important;
+        width: 100% !important;
+    }
+
+    .calendar-stat,
+    .stat-box {
+        min-width: 0 !important;
+        padding: 10px !important;
+        font-size: 12px !important;
+    }
+
+    .calendar-actions,
+    .availability-actions {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 8px !important;
+        width: 100% !important;
+        margin-top: 10px !important;
+    }
+
+    .calendar-actions button,
+    .availability-actions button,
+    .calendar-actions a,
+    .availability-actions a {
+        width: 100% !important;
+        min-height: 40px !important;
+        font-size: 13px !important;
+        white-space: normal !important;
+        text-align: center !important;
+    }
+
+    .calendar-wrapper,
+    .availability-calendar-wrapper,
+    .calendar-table-wrapper {
+        width: 100% !important;
+        max-width: 100% !important;
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch !important;
+        margin-top: 12px !important;
+    }
+
+    .calendar-grid {
+        display: grid !important;
+        grid-template-columns: repeat(7, minmax(34px, 1fr)) !important;
+        gap: 4px !important;
+        min-width: 100% !important;
+    }
+
+    .calendar-day,
+    .calendar-cell {
+        min-width: 0 !important;
+        min-height: 42px !important;
+        padding: 4px !important;
+        border-radius: 8px !important;
+        font-size: 11px !important;
+    }
+
+    .calendar-day-number {
+        font-size: 12px !important;
+        line-height: 1 !important;
+    }
+
+    /* Fix common overflow sources: force wrappers to not push page */
+    .availability-card .table-responsive,
+    .availability-card table,
+    .calendar-card table {
+        max-width: 100% !important;
+    }
+
+    /* Ensure the 'Setează luna indisponibilă' button sits under stats */
+    .set-month-unavailable,
+    .availability-set-month {
+        width: 100% !important;
+        display: block !important;
+        margin-top: 8px !important;
+    }
+
+}
+
+
+/* =============================================
+   PAGE-SPECIFIC FIXES: Services, Menu, Events, Calendar
+   (MAX 768px) - Only tablet & mobile overrides
+   ============================================= */
+
+@media (max-width: 768px) {
+    /* General page safety */
+    html,
+    body {
+        overflow-x: hidden !important;
+    }
+
+    .admin-main,
+    .admin-content {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 10px !important;
+        margin-left: 0 !important;
+    }
+
+    .card,
+    .admin-card {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 14px !important;
+        overflow: hidden !important;
+    }
+
+    /* TABLE rules (Services, Menu, Events) */
+    .table-responsive,
+    .admin-table-wrapper,
+    .table-wrapper {
+        width: 100% !important;
+        max-width: 100% !important;
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch !important;
+        border-radius: 14px !important;
+    }
+
+    table {
+        min-width: 720px !important;
+    }
+
+    th,
+    td {
+        padding: 10px !important;
+        font-size: 13px !important;
+        white-space: nowrap !important;
+    }
+
+    .table-actions {
+        display: flex !important;
+        gap: 8px !important;
+        flex-wrap: nowrap !important;
+    }
+
+    .table-actions a,
+    .table-actions button {
+        min-width: 92px !important;
+        min-height: 38px !important;
+        padding: 8px 10px !important;
+        font-size: 13px !important;
+    }
+
+    /* FORM rules */
+    .form-grid,
+    .admin-form-grid,
+    .settings-grid {
+        grid-template-columns: 1fr !important;
+        gap: 12px !important;
+    }
+
+    .form-group,
+    .input-group {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    input,
+    select,
+    textarea {
+        width: 100% !important;
+        max-width: 100% !important;
+        font-size: 15px !important;
+    }
+
+    .form-actions {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 10px !important;
+    }
+
+    .form-actions button,
+    .form-actions a {
+        width: 100% !important;
+        justify-content: center !important;
+    }
+
+    /* MENU page: small product images and prevent long names pushing layout */
+    .menu-image,
+    .product-image,
+    td img {
+        width: 54px !important;
+        height: 54px !important;
+        object-fit: cover !important;
+        border-radius: 10px !important;
+    }
+
+    /* Long product names should wrap or ellipsis */
+    td.product-name,
+    .product-name,
+    .menu-item-name {
+        max-width: 220px !important;
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
+        white-space: nowrap !important;
+      }
+
+    /* Events & Services: description cells compact */
+    td.description,
+    .description-cell {
+        max-width: 220px !important;
+        white-space: normal !important;
+        line-height: 1.35 !important;
+        overflow: hidden !important;
+        display: -webkit-box !important;
+        -webkit-line-clamp: 3 !important;
+        -webkit-box-orient: vertical !important;
+    }
+
+    /* Calendar: toolbar + grid compact and usable */
+    .calendar-toolbar {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 10px !important;
+    }
+
+    .calendar-toolbar input,
+    .calendar-toolbar select,
+    .calendar-toolbar button {
+        width: 100% !important;
+    }
+
+    .calendar-grid {
+        display: grid !important;
+        grid-template-columns: repeat(7, minmax(36px, 1fr)) !important;
+        gap: 4px !important;
+        width: 100% !important;
+    }
+
+    .calendar-day,
+    .calendar-cell {
+        min-height: 48px !important;
+        padding: 4px !important;
+        font-size: 11px !important;
+        border-radius: 8px !important;
+        box-sizing: border-box !important;
+        overflow: hidden !important;
+    }
+
+    .calendar-day-number {
+        font-size: 12px !important;
+    }
+
+    /* FullCalendar fallback styles (basic) */
+    .fc, .fc * {
+        box-sizing: border-box !important;
+        font-family: inherit !important;
+    }
+
+    .fc {
+        color: inherit !important;
+    }
+
+    .fc .fc-toolbar, .fc .fc-toolbar-chunk {
+        display: flex !important;
+        gap: 8px !important;
+        flex-wrap: wrap !important;
+        align-items: center !important;
+    }
+
+    .fc .fc-daygrid-day, .fc .fc-daygrid-day-frame, .fc .fc-daygrid-day-top {
+        min-height: 42px !important;
+        padding: 6px !important;
+        border-radius: 8px !important;
+        overflow: hidden !important;
+    }
+
+    .fc .fc-event {
+        display: block !important;
+        padding: 4px 6px !important;
+        border-radius: 8px !important;
+        background: #2d8cf0 !important;
+        color: #fff !important;
+        font-size: 12px !important;
+        white-space: nowrap !important;
+        text-overflow: ellipsis !important;
+        overflow: hidden !important;
+    }
+
+    .fc .fc-scrollgrid, .fc .fc-view-harness {
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch !important;
+    }
+
+}
+
+
+/* =============================================
+   MENU PAGE - MOBILE CARD LAYOUT
+   (MAX 768px) - Transform table to cards
+   ============================================= */
+
+@media (max-width: 768px) {
+    /* General mobile safety */
+    html,
+    body {
+        overflow-x: hidden !important;
+    }
+
+    .admin-main,
+    .admin-content,
+    .card,
+    .admin-card {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 10px !important;
+        box-sizing: border-box !important;
+    }
+
+    .card-header {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 12px !important;
+        margin-bottom: 16px !important;
+    }
+
+    .card-header h2 {
+        margin: 0 !important;
+        font-size: 20px !important;
+        line-height: 1.2 !important;
+    }
+
+    .card-header .btn,
+    .card-header a.btn,
+    .card-header .add-item-btn {
+        width: 100% !important;
+        max-width: 100% !important;
+        text-align: center !important;
+        padding: 12px 16px !important;
+        box-sizing: border-box !important;
+    }
+
+    /* Menu table mobile layout */
+    .menu-table {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .menu-table thead {
+        display: none !important;
+    }
+
+    .menu-table,
+    .menu-table tbody,
+    .menu-table tr,
+    .menu-table td {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box !important;
+    }
+
+    .menu-table tbody {
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .menu-table tr {
+        background: #FFFCF8 !important;
+        border: 1px solid rgba(111, 81, 53, 0.15) !important;
+        border-radius: 14px !important;
+        padding: 14px !important;
+        margin-bottom: 14px !important;
+        box-shadow: 0 8px 20px rgba(70, 45, 25, 0.06) !important;
+    }
+
+    .menu-table td {
+        padding: 0 !important;
+        border: none !important;
+        text-align: center !important;
+        margin-bottom: 10px !important;
+        word-break: break-word !important;
+    }
+
+    .menu-table td:last-child {
+        margin-bottom: 0 !important;
+    }
+
+    .menu-table td img {
+        width: 70px !important;
+        height: 70px !important;
+        object-fit: cover !important;
+        border-radius: 10px !important;
+        display: block !important;
+        margin: 0 auto 10px !important;
+    }
+
+    .menu-table td span,
+    .menu-table td p,
+    .menu-table td div {
+        font-size: 14px !important;
+        line-height: 1.4 !important;
+        color: var(--text-primary) !important;
+    }
+
+    .badge {
+        display: inline-block !important;
+        padding: 6px 12px !important;
+        border-radius: 20px !important;
+        font-size: 12px !important;
+        font-weight: 600 !important;
+        margin: 8px 0 !important;
+    }
+
+    .menu-actions {
+        display: flex !important;
+        justify-content: center !important;
+        gap: 8px !important;
+        flex-wrap: wrap !important;
+        margin-top: 10px !important;
+        width: 100% !important;
+    }
+
+    .menu-actions a,
+    .menu-actions button {
+        width: auto !important;
+        min-width: 90px !important;
+        padding: 9px 12px !important;
+        font-size: 13px !important;
+        border-radius: 10px !important;
+    }
+
+    .menu-table td .actions,
+    .actions {
+        display: flex !important;
+        justify-content: center !important;
+        gap: 8px !important;
+        flex-wrap: wrap !important;
+        margin-top: 10px !important;
+    }
+
+    .menu-table td .actions a,
+    .menu-table td .actions button,
+    .actions a,
+    .actions button {
+        flex: 1 1 auto !important;
+        min-width: 90px !important;
+        min-height: 38px !important;
+        padding: 9px 12px !important;
+        font-size: 13px !important;
+    }
+
+    .btn-warning,
+    .btn-danger {
+        width: 100% !important;
+        max-width: 180px !important;
+    }
+
+    .btn-warning,
+    .btn-danger,
+    .btn-sm {
+        box-sizing: border-box !important;
+    }
+
+    .menu-item-label,
+    .menu-item-value {
+        display: block !important;
+        width: 100% !important;
+        text-align: center !important;
+    }
+}
+
+    table tbody {
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    /* Each row becomes a card */
+    table tr {
+        background: #FFFCF8 !important;
+        border: 1px solid rgba(111, 81, 53, 0.15) !important;
+        border-radius: 14px !important;
+        padding: 14px !important;
+        margin-bottom: 14px !important;
+        box-shadow: 0 8px 20px rgba(70, 45, 25, 0.06) !important;
+    }
+
+    /* Table cells (td) arranged vertically */
+    table td {
+        padding: 0 !important;
+        border: none !important;
+        text-align: center !important;
+        margin-bottom: 12px !important;
+        word-break: break-word !important;
+    }
+
+    table td:last-child {
+        margin-bottom: 0 !important;
+    }
+
+    /* Image styling in cards */
+    table td img {
+        width: 72px !important;
+        height: 72px !important;
+        object-fit: cover !important;
+        border-radius: 10px !important;
+        display: block !important;
+        margin: 0 auto 10px !important;
+    }
+
+    /* Text content styling */
+    table td:not(:has(img)):not(:has(.badge)):not(:has(.actions)) {
+        font-size: 14px !important;
+        line-height: 1.4 !important;
+    }
+
+    /* Badge styling */
+    .badge {
+        display: inline-block !important;
+        padding: 6px 12px !important;
+        border-radius: 20px !important;
+        font-size: 12px !important;
+        font-weight: 600 !important;
+        margin: 8px 0 !important;
+    }
+
+    .badge-success {
+        background: rgba(76, 175, 80, 0.15) !important;
+        color: #4CAF50 !important;
+    }
+
+    .badge-danger {
+        background: rgba(244, 67, 54, 0.15) !important;
+        color: #F44336 !important;
+    }
+
+    /* Actions (Edit, Delete buttons) */
+    table td .actions,
+    .actions {
+        display: flex !important;
+        justify-content: center !important;
+        gap: 10px !important;
+        flex-wrap: wrap !important;
+        margin-top: 10px !important;
+        width: 100% !important;
+    }
+
+    table td .actions a,
+    table td .actions button,
+    .actions a,
+    .actions button {
+        flex: 1 1 auto !important;
+        min-width: 100px !important;
+        min-height: 40px !important;
+        padding: 9px 12px !important;
+        font-size: 13px !important;
+        border-radius: 8px !important;
+        border: none !important;
+        cursor: pointer !important;
+        transition: all 0.2s ease !important;
+    }
+
+    .btn-warning {
+        background: #FFC107 !important;
+        color: #fff !important;
+    }
+
+    .btn-warning:hover {
+        background: #FFB300 !important;
+        transform: scale(1.02) !important;
+    }
+
+    .btn-danger {
+        background: #F44336 !important;
+        color: #fff !important;
+    }
+
+    .btn-danger:hover {
+        background: #DA190B !important;
+        transform: scale(1.02) !important;
+    }
+
+    /* Spaced label-value pairs if needed */
+    .menu-item-row {
+        display: flex !important;
+        justify-content: space-between !important;
+        padding: 8px 0 !important;
+        border-bottom: 1px solid rgba(111, 81, 53, 0.08) !important;
+    }
+
+    .menu-item-row:last-child {
+        border-bottom: none !important;
+    }
+
+    .menu-item-label {
+        font-weight: 600 !important;
+        color: var(--text-secondary) !important;
+        font-size: 12px !important;
+    }
+
+    .menu-item-value {
+        font-size: 13px !important;
+        color: var(--text-primary) !important;
+    }
+
+}
+

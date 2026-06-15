@@ -1,0 +1,16 @@
+<svg width="420" height="420" viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="goldWave" x1="0" y1="0" x2="420" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D9B56A" stop-opacity="0.92"/>
+      <stop offset="40%" stop-color="#F5E4C4" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#B78F53" stop-opacity="0.28"/>
+    </linearGradient>
+  </defs>
+  <path d="M420 6C382 24 348 60 322 96C298 128 286 166 292 200C298 230 318 260 346 284C372 306 398 326 420 342" stroke="url(#goldWave)" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
+  <path d="M420 30C386 46 352 86 328 118C310 144 302 174 308 204C314 232 332 260 354 282C372 300 392 318 420 342" stroke="url(#goldWave)" stroke-width="1.8" stroke-linecap="round" opacity="0.7"/>
+  <path d="M420 58C392 78 358 116 334 146C318 170 310 198 316 226C322 252 342 278 364 298C384 316 404 332 420 342" stroke="url(#goldWave)" stroke-width="1.4" stroke-linecap="round" opacity="0.45"/>
+  <path d="M320 80C352 102 378 132 392 160" stroke="url(#goldWave)" stroke-width="1.6" stroke-linecap="round" opacity="0.7"/>
+  <path d="M338 118C362 136 382 158 396 182" stroke="url(#goldWave)" stroke-width="1.8" stroke-linecap="round" opacity="0.72"/>
+  <path d="M348 156C368 174 386 192 398 212" stroke="url(#goldWave)" stroke-width="1.6" stroke-linecap="round" opacity="0.6"/>
+  <path d="M318 198C336 182 354 170 372 162" stroke="url(#goldWave)" stroke-width="1.7" stroke-linecap="round" opacity="0.58"/>
+</svg>
